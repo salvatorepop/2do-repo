@@ -8,3 +8,7 @@ El contador
 ---- conflict principal
 El señor de los anillos
 Morfeo
+---- conflicto
+Red line
+El extraño mundo de jack
+>>>>>>> conflicto
